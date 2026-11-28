@@ -39,6 +39,7 @@ document.querySelectorAll('.gallery-item').forEach((link) => {
     galleryOpener = link;
     fullImage.src = link.href;
     fullImage.alt = link.querySelector('img').alt;
+    fullImage.classList.toggle('portrait-background', Boolean(link.closest('.portrait-gallery')));
     lightbox.showModal();
     document.body.classList.add('gallery-open');
   });
